@@ -3,7 +3,7 @@
 Proyecto de realidad virtual desarrollado en Unreal Engine con integración del Meta XR Plugin y cuatro estaciones de minijuegos interactivas en un nivel personalizado (`L_SalaMinijuegos`).
 
 ## Entorno y ejecución
-- **Versión de Unreal Engine:** 5.4.0
+- **Versión de Unreal Engine:** 5.8.4
 - **Versión de Meta XR Plugin:** 210.0.0.30.2
 - **Nivel principal:** `Content/.../L_SalaMinijuegos`
 - **Cómo abrir el proyecto:**
